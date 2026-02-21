@@ -1,8 +1,8 @@
 {
   "name": "rxfire/storage",
-  "browser": "../dist/storage/index.esm.js",
-  "main": "../dist/storage/index.cjs.js",
-  "module": "../dist/storage/index.esm.js",
-  "typings": "../dist/storage/index.d.ts",
+  "browser": "index.esm.js",
+  "main": "index.cjs.js",
+  "module": "index.esm.js",
+  "typings": "index.d.ts",
   "sideEffects": false
 }

@@ -1,8 +1,8 @@
 {
   "name": "rxfire/firestore/lite",
-  "browser": "../../dist/firestore/lite/index.esm.js",
-  "main": "../../dist/firestore/lite/index.cjs.js",
-  "module": "../../dist/firestore/lite/index.esm.js",
-  "typings": "../../dist/firestore/lite/index.d.ts",
+  "browser": "index.esm.js",
+  "main": "index.cjs.js",
+  "module": "index.esm.js",
+  "typings": "index.d.ts",
   "sideEffects": false
 }
